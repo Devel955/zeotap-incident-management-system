@@ -1,0 +1,16 @@
+{
+  "name": "ims-backend",
+  "version": "1.0.0",
+  "description": "Async Incident Management System backend for Zeotap Infrastructure/SRE assignment",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js",
+    "load:sample": "node scripts/replay-sample.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

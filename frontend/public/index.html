@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IMS Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Mission-Critical IMS</p>
+          <h1>Incident Dashboard</h1>
+        </div>
+        <div class="health" id="health">Connecting...</div>
+      </section>
+
+      <section class="metrics" id="metrics"></section>
+
+      <section class="workspace">
+        <aside class="feed">
+          <div class="section-title">
+            <h2>Live Feed</h2>
+            <button id="simulateBtn" type="button">Simulate Failure</button>
+          </div>
+          <div id="incidentList" class="incident-list"></div>
+        </aside>
+
+        <section class="detail" id="detail">
+          <div class="empty-state">Select an incident to inspect signals and submit RCA.</div>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

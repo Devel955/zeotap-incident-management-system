@@ -1,0 +1,18 @@
+{
+  "name": "zeotap-incident-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zeotap Infrastructure/SRE Intern assignment: resilient Incident Management System",
+  "scripts": {
+    "start:backend": "node backend/src/server.js",
+    "start:frontend": "node frontend/server.js",
+    "test": "node --test backend/tests/*.test.js",
+    "compose:up": "docker compose up --build",
+    "compose:down": "docker compose down -v",
+    "load:sample": "node backend/scripts/replay-sample.js",
+    "make:submission-pdf": "python scripts/make_submission_pdf.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

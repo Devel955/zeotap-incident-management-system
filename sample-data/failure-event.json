@@ -1,0 +1,33 @@
+{
+  "description": "RDBMS outage followed by MCP host degradation",
+  "signals": [
+    {
+      "componentId": "RDBMS_PRIMARY_01",
+      "componentType": "RDBMS",
+      "message": "Connection pool exhausted",
+      "payload": {
+        "latencyMs": 5400,
+        "errorRate": 0.38,
+        "region": "ap-south-1"
+      }
+    },
+    {
+      "componentId": "RDBMS_PRIMARY_01",
+      "componentType": "RDBMS",
+      "message": "Write timeout",
+      "payload": {
+        "query": "orders.insert",
+        "timeoutMs": 5000
+      }
+    },
+    {
+      "componentId": "MCP_HOST_07",
+      "componentType": "MCP",
+      "message": "Tool host unavailable after database retries",
+      "payload": {
+        "dependency": "RDBMS_PRIMARY_01",
+        "retryCount": 5
+      }
+    }
+  ]
+}
